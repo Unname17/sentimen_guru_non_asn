@@ -1,0 +1,17 @@
+
+Berdasarkan hasil LDA, berikut interpretasi awal topik-topik yang muncul:
+
+1. SENTIMEN POSITIF:
+   - Topik 1: ... (misal: dukungan terhadap peningkatan kesejahteraan guru)
+   - Topik 2: ... (misal: apresiasi terhadap kebijakan PPPK)
+   - Topik 3: ... (misal: harapan akan masa depan pendidikan)
+
+2. SENTIMEN NETRAL:
+   - Topik 1: ... (misal: pertanyaan teknis tentang implementasi)
+   - Topik 2: ... (misal: informasi tentang jadwal seleksi)
+   - Topik 3: ... (misal: diskusi tentang persyaratan)
+
+3. SENTIMEN NEGATIF:
+   - Topik 1: ... (misal: kekhawatiran tentang nasib honorer lama)
+   - Topik 2: ... (misal: kritik terhadap anggaran MBG)
+   - Topik 3: ... (misal: ketidakpercayaan pada pemerintah)
